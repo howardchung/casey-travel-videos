@@ -11,7 +11,7 @@ import {
   Table2,
   X,
 } from 'lucide-react';
-import bundledDataset from './data/travel-videos.json';
+import bundledDataset from '../travel-videos.json';
 import { MetricsStrip } from './components/MetricsStrip';
 import { Sidebar } from './components/Sidebar';
 import { VideoCards } from './components/VideoCards';
